@@ -1,0 +1,10 @@
+tmpfile
+*.tmp
+*.o
+parser_demo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*~
+*.bak
